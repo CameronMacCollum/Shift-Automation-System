@@ -79,6 +79,69 @@ The system automatically generates a structured Slack report after a shift is su
 
 ---
 
+## Code Samples
+
+The automation layer of this project was developed using **Google Apps Script** to process AppSheet submissions, synchronize data, and generate automated Slack reports. The repository includes representative, sanitized excerpts of the production code that demonstrate the core architecture while omitting organization-specific configuration and credentials.
+
+### Repository Structure
+
+```text
+Shift-Automation-System
+│
+├── README.md
+├── images/
+│   ├── app-workflow.png
+│   └── slack-workflow.png
+│
+├── scripts/
+│   ├── webhook-handler.gs
+│   ├── slack-integration.gs
+│   └── report-formatting.gs
+│
+└── docs/
+```
+
+### 📂 `scripts/webhook-handler.gs`
+
+The primary entry point for the automation workflow.
+
+**Responsibilities**
+- Receives AppSheet webhook submissions
+- Parses and validates incoming report data
+- Prevents duplicate submissions using script properties
+- Coordinates report generation
+- Initiates Slack reporting workflows
+
+---
+
+### 📂 `scripts/slack-integration.gs`
+
+Handles communication with the Slack API and Google Drive.
+
+**Responsibilities**
+- Posts formatted shift reports
+- Creates threaded station reports
+- Uploads station and cleaning photos
+- Locates and retrieves files from Google Drive
+- Manages Slack API requests
+
+---
+
+### 📂 `scripts/report-formatting.gs`
+
+Provides reusable helper functions used throughout the automation.
+
+**Responsibilities**
+- Formats shift summaries
+- Generates grade indicators
+- Formats timestamps
+- Cleans and validates incoming data
+- Standardizes report output
+
+> **Note:** Sensitive information including Slack tokens, channel IDs, Google Drive folder IDs, and other configuration values have been removed and replaced with secure Script Properties before publication.
+
+---
+
 ## Challenges Solved
 
 - Prevented duplicate Slack notifications
