@@ -73,7 +73,7 @@ The application guides users through every stage of the reporting process—from
 
 The system automatically generates a structured Slack report after a shift is submitted. The report includes shift details, performance metrics, completion checks, team member recognition, coaching notes, station evaluations, grades, and photo documentation.
 
-Employee names have been intentionally blurred for privacy.
+> Employee names have been intentionally blurred for privacy.
 
 ![](images/slack-workflow.png)
 
