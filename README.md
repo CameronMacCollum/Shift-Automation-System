@@ -67,9 +67,7 @@ The application guides users through every stage of the reporting process—from
 
 > Employee names have been intentionally blurred for privacy.
 
-<p align="center">
-  <img src="images/appsheet-workflow.png" width="900">
-</p>
+![](images/app-workflow.png)
 
 ### Slack Workflow
 
@@ -77,9 +75,7 @@ The system automatically generates a structured Slack report after a shift is su
 
 Employee names have been intentionally blurred for privacy.
 
-<p align="center">
-  <img src="images/slack-workflow.png" width="900">
-</p>
+![](images/slack-workflow.png)
 
 ---
 
