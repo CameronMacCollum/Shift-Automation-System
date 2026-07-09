@@ -1,5 +1,14 @@
+/**
+ * Webhook Handler
+ *
+ * Receives AppSheet submissions, validates incoming data,
+ * prevents duplicate processing, and coordinates automated
+ * Slack reporting workflows.
+ */
+
 // Sanitized Google Apps Script excerpt.
-// Sensitive tokens, channel IDs, and folder IDs are stored in Script Properties.
+// Sensitive values such as Slack tokens, channel IDs, and folder IDs
+// are stored in Script Properties and are not included in this repository.
 
 function doPost(e) {
   const lock = LockService.getScriptLock();
