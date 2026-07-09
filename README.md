@@ -11,8 +11,11 @@ The Shift Automation System is a custom workflow automation platform developed t
 - Digital shift reports
 - Station evaluation forms
 - Automated Slack notifications
+- Threaded station reports
 - Photo documentation
+- Cleaning verification
 - Performance tracking
+- Leadership dashboards
 - Role-based permissions
 - Google Sheets integration
 
@@ -37,7 +40,13 @@ The Shift Automation System is a custom workflow automation platform developed t
 
 ## Screenshots
 
-*(Application screenshots coming soon.)*
+### Slack Workflow
+
+The system automatically generates a structured Slack report after a shift is submitted. The report includes shift details, performance metrics, completion checks, team member recognition, coaching notes, station evaluations, grades, and photo documentation.
+
+Employee names have been intentionally blurred for privacy.
+
+![Slack Workflow](images/slack-workflow.png)
 
 ---
 
