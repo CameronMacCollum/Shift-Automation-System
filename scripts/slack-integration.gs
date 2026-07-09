@@ -1,3 +1,10 @@
+/**
+ * Slack Integration
+ *
+ * Handles communication with the Slack API including
+ * message creation, threaded replies, and photo uploads.
+ */
+
 // Sanitized Google Apps Script excerpt.
 // Sensitive values such as Slack tokens, channel IDs, and folder IDs
 // are stored in Script Properties and are not included in this repository.
