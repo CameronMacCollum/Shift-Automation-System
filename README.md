@@ -2,9 +2,7 @@
 
 ## Overview
 
-The Shift Automation System is a workflow automation platform designed to replace manual paper-based shift reporting with a centralized digital solution.
-
-Built for restaurant leadership, the system streamlines shift documentation, station evaluations, team accountability, and communication by integrating AppSheet, Google Apps Script, Google Sheets, and Slack into a single automated workflow.
+The Shift Automation System is a custom workflow automation platform developed to digitize restaurant leadership operations. The application replaces manual paper-based shift reports with a centralized solution for documenting performance, evaluating stations, tracking accountability, and automatically communicating results through Slack.
 
 ---
 
