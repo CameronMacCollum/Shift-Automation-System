@@ -34,7 +34,28 @@ The Shift Automation System is a custom workflow automation platform developed t
 
 ## Architecture
 
-*(Architecture diagram coming soon.)*
+The Shift Automation System uses an event-driven workflow connecting AppSheet, Google Sheets, Google Apps Script, and Slack.
+
+```mermaid
+flowchart TD
+    A[Team Member / Shift Lead] --> B[AppSheet Forms]
+    B --> C[Google Sheets Database]
+    C --> D[Google Apps Script]
+    D --> E[Slack API]
+    E --> F[Main Shift Report]
+    E --> G[Threaded Station Reports]
+    E --> H[Photo Documentation]
+```
+
+### Workflow
+
+1. Team members and shift leads submit reports through AppSheet forms.
+2. AppSheet stores report data, station checks, grades, and photos in Google Sheets.
+3. Google Apps Script processes the submitted data.
+4. The script formats the information into structured Slack messages.
+5. Slack receives a main shift report with threaded station evaluations and photo documentation.
+
+This workflow replaced manual paper-based reporting with a centralized digital process that improved visibility, accountability, and leadership communication.
 
 ---
 
