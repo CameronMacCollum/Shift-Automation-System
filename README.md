@@ -59,7 +59,17 @@ This workflow replaced manual paper-based reporting with a centralized digital p
 
 ---
 
-## Screenshots
+## User Interface
+
+### AppSheet Workflow
+
+The application guides users through every stage of the reporting process—from creating the master shift report, to completing station evaluations, reviewing performance, and assigning final grades. Built-in validation ensures all required information is submitted before the report is finalized.
+
+> Employee names have been intentionally blurred for privacy.
+
+<p align="center">
+  <img src="images/appsheet-workflow.png" width="900">
+</p>
 
 ### Slack Workflow
 
@@ -67,7 +77,9 @@ The system automatically generates a structured Slack report after a shift is su
 
 Employee names have been intentionally blurred for privacy.
 
-![Slack Workflow](images/slack-workflow.png)
+<p align="center">
+  <img src="images/slack-workflow.png" width="900">
+</p>
 
 ---
 
