@@ -1,3 +1,11 @@
+/**
+ * Report Formatting Utilities
+ *
+ * Helper functions used to format grades,
+ * timestamps, shift summaries, and other
+ * report content before publication.
+ */
+
 // Sanitized Google Apps Script excerpt.
 // Sensitive values such as Slack tokens, channel IDs, and folder IDs
 // are stored in Script Properties and are not included in this repository.
