@@ -81,10 +81,20 @@ Employee names have been intentionally blurred for privacy.
 
 ---
 
+## Lessons Learned
+
+- Designed an automation workflow for real operational users
+- Modeled related data across shift reports, station checks, grades, and photos
+- Integrated AppSheet, Google Sheets, Google Apps Script, and Slack
+- Debugged duplicate webhook submissions and timing issues
+- Improved reporting visibility through structured Slack messages and threaded station updates
+
+---
+
 ## Future Improvements
 
 - AI-generated shift summaries
-- Advanced analytics dashboard
-- Mobile UI improvements
-- Authentication enhancements
-- Database migration
+- Analytics dashboard for shift and station trends
+- Mobile push notifications
+- More advanced role-based permissions
+- Database migration from Google Sheets to a dedicated backend
