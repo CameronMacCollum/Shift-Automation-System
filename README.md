@@ -1,5 +1,7 @@
 # Shift Automation System
 
+> **This was the prototype.** It has since been rebuilt from the ground up as **ShiftCaliber**, a full-stack TypeScript, React and Supabase (PostgreSQL) platform. See the [ShiftCaliber overview](https://github.com/CameronMacCollum/shiftcaliber-overview).
+
 ## Overview
 
 The Shift Automation System is a custom workflow automation platform developed to digitize restaurant leadership operations. The application replaces manual paper-based shift reports with a centralized solution for documenting performance, evaluating stations, tracking accountability, and automatically communicating results through Slack.
